@@ -1,6 +1,6 @@
 # pullyo
 
-Independent developer in South Korea building deterministic agent control planes, local-first security tools, and small zero-dependency utilities.
+Solo dev in Korea. I build small, local-first AI tools with zero dependencies.
 
 ### Projects
 
