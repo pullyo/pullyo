@@ -1,6 +1,5 @@
-# pullyo
-
-Solo dev in Korea. I build small, local-first AI tools with zero dependencies.
+Solo dev in Korea. 
+I build small, local-first AI tools with zero dependencies.
 
 ### Projects
 
