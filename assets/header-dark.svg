@@ -1,0 +1,40 @@
+<svg width="880" height="210" viewBox="0 0 880 210" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="glowDark" cx="82%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.34"/>
+      <stop offset="55%" stop-color="#1D4ED8" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="gridDark" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#21262D" stroke-width="0.7"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="880" height="210" rx="14" fill="#0D1117"/>
+  <rect width="880" height="210" rx="14" fill="url(#gridDark)" opacity="0.65"/>
+  <rect width="880" height="210" rx="14" fill="url(#glowDark)"/>
+  <rect x="0.75" y="0.75" width="878.5" height="208.5" rx="13.25" stroke="#30363D" stroke-width="1.5"/>
+
+  <!-- Minimal orbital rings (Blue Silence motif) -->
+  <g transform="translate(725, 105)">
+    <circle r="76" stroke="#3B82F6" stroke-opacity="0.16" stroke-width="1"/>
+    <circle r="54" stroke="#60A5FA" stroke-opacity="0.28" stroke-width="1.2" stroke-dasharray="4 6"/>
+    <circle r="33" stroke="#93C5FD" stroke-opacity="0.45" stroke-width="1.4"/>
+    <circle r="11" fill="#2563EB" fill-opacity="0.88"/>
+    <circle r="4.5" fill="#DBEAFE"/>
+    <circle cx="54" cy="0" r="3" fill="#60A5FA"/>
+    <circle cx="-23" cy="-24" r="2.5" fill="#93C5FD"/>
+  </g>
+
+  <!-- Text block -->
+  <text x="52" y="64" fill="#60A5FA" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" letter-spacing="2.2">SOLO DEV · SOUTH KOREA</text>
+  <text x="52" y="114" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="46" font-weight="700" letter-spacing="-1">pullyo</text>
+  <rect x="52" y="129" width="180" height="2" rx="1" fill="url(#accentLine)"/>
+  <text x="52" y="159" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="400">Building local-first, zero-dependency tools for AI coding agents.</text>
+  <text x="52" y="182" fill="#6E7681" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">python · rust · sqlite · git worktree</text>
+</svg>
