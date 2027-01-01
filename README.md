@@ -1,29 +1,36 @@
-<table width="100%">
-<tr>
-<td width="54%" align="center" valign="middle">
+<div align="center">
+
+<img src="./assets/before-dawn.gif" width="760" alt="My profile character at a laptop beside a window before dawn" />
 
 <h1>pullyo</h1>
 
-<samp>夜明け前 · before dawn</samp>
+<sub>夜明け前　·　BEFORE DAWN</sub>
 
-<p>Independent developer in South Korea.<br>Building local-first AI, agent safety<br>and small, useful developer tools.</p>
+<p><strong>Independent developer in South Korea.</strong><br>
+Building local-first AI, safer agents, and small tools that actually help.</p>
 
-<p><a href="https://x.com/PulyoSensei">X</a> · <a href="https://huggingface.co/plant313">Hugging Face</a> · <a href="https://pullyo.github.io/blue-silence/">Website</a></p>
+<p>
+<a href="https://x.com/PulyoSensei">X</a>　/　<a href="https://huggingface.co/plant313">Hugging Face</a>　/　<a href="https://pullyo.github.io/blue-silence/">Website</a>
+</p>
 
-</td>
-<td width="46%" align="center">
-<img src="./assets/before-dawn.gif" width="440" alt="Animated anime scene: my profile character at a laptop beside a window before dawn">
-</td>
-</tr>
-</table>
+<br>
 
-<p align="center"><samp>静かな夜、少しずつ未来を作る。<br>A quiet night, building the future one step at a time.</samp></p>
+<samp>静かな夜、少しずつ未来を作る。</samp><br>
+<sub>A quiet night, building the future one step at a time.</sub>
 
-## What I'm building
+</div>
 
-<a href="https://github.com/pullyo/blue-silence"><img src="https://img.shields.io/badge/Blue%20Silence-Explore%20the%20project-4B66B8?style=flat-square" alt="Blue Silence — explore the project"></a>
+<br>
 
-**[Blue Silence](https://github.com/pullyo/blue-silence)** — a local control harness for AI coding agents. Scoped execution, explicit approvals, independent verification, and selective recovery.
+---
+
+## 01 ／ Currently building
+
+### [Blue Silence](https://github.com/pullyo/blue-silence)
+
+**AI coding, backed by evidence.**
+
+A local control harness for AI coding agents. Scoped execution, explicit approval, independent verification, and selective recovery.
 
 ```sh
 uvx --from 'blue-silence==0.1.0' blusil-demo
@@ -31,35 +38,51 @@ uvx --from 'blue-silence==0.1.0' blusil-demo
 
 <sub>v0.1 prototype · offline mock-worker demo · not an OS sandbox</sub>
 
-[Project site](https://pullyo.github.io/blue-silence/) · [PyPI](https://pypi.org/project/blue-silence/0.1.0/) · [@BluSil22](https://x.com/BluSil22)
+[Explore Blue Silence ↗](https://pullyo.github.io/blue-silence/)　·　[Source code](https://github.com/pullyo/blue-silence)　·　[PyPI](https://pypi.org/project/blue-silence/0.1.0/)　·　[@BluSil22](https://x.com/BluSil22)
+
+<br>
+
+## 02 ／ Other projects
 
 <table width="100%">
 <tr>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/pullyo/purify">Purify</a></h3>
+
 <sub>AGENT SECURITY</sub>
-<p>Read-only scanner for risky AI agent instructions and configurations. Offline by default.</p>
-<a href="https://github.com/pullyo/purify">View repository ↗</a>
+
+<h3><a href="https://github.com/pullyo/purify">Purify ↗</a></h3>
+
+Read-only scanner for risky AI agent instructions and configurations. Offline by default.
+
 </td>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/pullyo/vigil">Vigil</a></h3>
+
 <sub>SUPPLY CHAIN</sub>
-<p>Dependency license auditing, vulnerability lookups and policy checks.</p>
-<a href="https://github.com/pullyo/vigil">View repository ↗</a>
+
+<h3><a href="https://github.com/pullyo/vigil">Vigil ↗</a></h3>
+
+Dependency license auditing, vulnerability lookups and policy checks.
+
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/pullyo/pankeki">Pankeki</a></h3>
+
 <sub>CREATIVE AI</sub>
-<p>Local character creation, image editing and experimental 2D motion tools.</p>
-<a href="https://github.com/pullyo/pankeki">View repository ↗</a>
+
+<h3><a href="https://github.com/pullyo/pankeki">Pankeki ↗</a></h3>
+
+Local character creation, image editing and experimental 2D motion tools.
+
 </td>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/pullyo/jangin">Jangin</a></h3>
+
 <sub>HUMAN-IN-THE-LOOP</sub>
-<p>An AI workflow partner with explicit approval gates.</p>
-<a href="https://github.com/pullyo/jangin">View repository ↗</a>
+
+<h3><a href="https://github.com/pullyo/jangin">Jangin ↗</a></h3>
+
+An AI workflow partner with explicit approval gates.
+
 </td>
 </tr>
 </table>
@@ -73,16 +96,13 @@ uvx --from 'blue-silence==0.1.0' blusil-demo
 
 </details>
 
-## Tools & technologies
+<br>
 
-<p>
-<img src="https://img.shields.io/badge/Python-526BA8?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python">
-<img src="https://img.shields.io/badge/Rust-526BA8?style=flat-square&amp;logo=rust&amp;logoColor=white" alt="Rust">
-<img src="https://img.shields.io/badge/SQLite-526BA8?style=flat-square&amp;logo=sqlite&amp;logoColor=white" alt="SQLite">
-<img src="https://img.shields.io/badge/Git-526BA8?style=flat-square&amp;logo=git&amp;logoColor=white" alt="Git">
+## 03 ／ A little progress every day
+
+<p align="center">
+  <sub>Python　·　Rust　·　SQLite　·　Git</sub>
 </p>
-
-## GitHub activity
 
 <p align="center">
 <picture>
@@ -94,6 +114,14 @@ uvx --from 'blue-silence==0.1.0' blusil-demo
 
 <p align="center"><sub><a href="https://github.com/pullyo?tab=overview">GitHub contribution history</a></sub></p>
 
+
 ---
 
-<p align="center"><samp>また明日。 · see you tomorrow.</samp></p>
+<div align="center">
+
+<br>
+
+<samp>また明日。</samp><br>
+<sub>See you tomorrow.</sub>
+
+</div>
