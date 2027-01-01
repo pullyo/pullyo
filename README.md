@@ -1,9 +1,5 @@
 <img src="./assets/iroha-sparkle.gif" width="100%" alt="Sakayori Iroha at a laptop, eyes sparkling" />
 
-### Hi, I'm pullyo! 👋
-
-<sub>少しずつ、未来を作る。</sub>
-
 ## ☕ About me
 
 - Based in **South Korea**.
