@@ -1,26 +1,20 @@
-<div align="center">
-
 <img src="./assets/iroha-sparkle.gif" width="100%" alt="Sakayori Iroha at a laptop, eyes sparkling" />
 
-<h1>pullyo</h1>
+### Hi, I'm pullyo! 👋
 
-<samp>静かな夜、少しずつ未来を作る。</samp>
+<sub>少しずつ、未来を作る。</sub>
 
-<p>Hi, I'm pullyo.<br>
-I build local-first AI and safer developer tools in Korea.</p>
+## ☕ About me
 
-<p>
-<a href="https://x.com/PulyoSensei">X</a>　·　<a href="https://huggingface.co/plant313">Hugging Face</a>　·　<a href="https://pullyo.github.io/blue-silence/">Website</a>
-</p>
+- Based in **South Korea**.
+- Independent developer building local-first AI and safer developer tools.
+- Working with **Python · Rust · SQLite**.
 
-<br>
+## 💻 Currently building
 
-<sub>Currently building</sub><br>
-<strong><a href="https://github.com/pullyo/blue-silence">Blue Silence</a></strong>　·　AI coding, backed by evidence.
+**[Blue Silence](https://github.com/pullyo/blue-silence)** — AI coding, backed by evidence.
 
-</div>
-
----
+[Project site ↗](https://pullyo.github.io/blue-silence/)
 
 <details>
 <summary>Projects　/　プロジェクト</summary>
@@ -66,11 +60,13 @@ uvx --from 'blue-silence==0.1.0' blusil-demo
 
 </details>
 
+
+## 📫 Find me
+
+[ X ](https://x.com/PulyoSensei)　·　[ Hugging Face ](https://huggingface.co/plant313)　·　[ Website ](https://pullyo.github.io/blue-silence/)
+
 <div align="center">
 
-<br>
-
-<samp>また明日。</samp><br>
-<sub>See you tomorrow.</sub>
+<sub>また明日。 · See you tomorrow.</sub>
 
 </div>
