@@ -1,91 +1,99 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg">
-    <img src="./assets/header-dark.svg" alt="pullyo — independent developer, South Korea" width="100%">
-  </picture>
-</p>
+<table width="100%">
+<tr>
+<td width="54%" align="center" valign="middle">
 
-<p align="center">
-  <samp>local-first AI · agent safety · developer tools</samp>
-</p>
+<h1>pullyo</h1>
 
-<p align="center">
-  <a href="https://github.com/pullyo/blue-silence">Blue Silence</a> &nbsp;·&nbsp;
-  <a href="https://github.com/pullyo/purify">Purify</a> &nbsp;·&nbsp;
-  <a href="https://github.com/pullyo/vigil">Vigil</a> &nbsp;·&nbsp;
-  <a href="https://huggingface.co/plant313">Hugging Face</a> &nbsp;·&nbsp;
-  <a href="https://x.com/PulyoSensei">X</a>
-</p>
+<samp>夜明け前 · before dawn</samp>
 
----
+<p>Independent developer in South Korea.<br>Building local-first AI, agent safety<br>and small, useful developer tools.</p>
 
-### Hello, I'm pullyo.
+<p><a href="https://x.com/PulyoSensei">X</a> · <a href="https://huggingface.co/plant313">Hugging Face</a> · <a href="https://pullyo.github.io/blue-silence/">Website</a></p>
 
-I'm an independent developer based in South Korea. I build small, inspectable tools around AI agents, local workflows, and the parts of software that are easy to overlook: **permissions, evidence, and recovery**.
+</td>
+<td width="46%" align="center">
+<img src="./assets/before-dawn.gif" width="440" alt="Animated anime scene: my profile character at a laptop beside a window before dawn">
+</td>
+</tr>
+</table>
 
-I like practical experiments, careful boundaries, and demos you can reproduce yourself.
+<p align="center"><samp>静かな夜、少しずつ未来を作る。<br>A quiet night, building the future one step at a time.</samp></p>
 
-### Selected work
+## What I'm building
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/pullyo/blue-silence">Blue Silence</a></h3>
-      <p><strong>Control harness for AI coding agents</strong></p>
-      <p>Scoped execution, one-use approvals, independent evidence checks, and selective recovery. A v0.1 prototype, not an OS sandbox.</p>
-      <a href="https://pullyo.github.io/blue-silence/">Website</a> · <a href="https://github.com/pullyo/blue-silence">Source</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/pullyo/purify">Purify</a></h3>
-      <p><strong>Read-only security scanner</strong></p>
-      <p>Looks for risky instructions and configurations across AI agent surfaces and development projects. Python standard library, offline by default.</p>
-      <a href="https://github.com/pullyo/purify">Explore repository</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/pullyo/vigil">Vigil</a></h3>
-      <p><strong>Dependency supply-chain checks</strong></p>
-      <p>License auditing, opt-in vulnerability lookup, policy checks, and CI-friendly reports across popular package ecosystems.</p>
-      <a href="https://github.com/pullyo/vigil">Explore repository</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/pullyo/pankeki">Pankeki</a></h3>
-      <p><strong>Local character-creation workspace</strong></p>
-      <p>An experimental studio for AI-assisted image generation, editing, and 2D motion with local creative tools.</p>
-      <a href="https://github.com/pullyo/pankeki">Explore repository</a>
-    </td>
-  </tr>
+<a href="https://github.com/pullyo/blue-silence"><img src="https://img.shields.io/badge/Blue%20Silence-Explore%20the%20project-4B66B8?style=flat-square" alt="Blue Silence — explore the project"></a>
+
+**[Blue Silence](https://github.com/pullyo/blue-silence)** — a local control harness for AI coding agents. Scoped execution, explicit approvals, independent verification, and selective recovery.
+
+```sh
+uvx --from 'blue-silence==0.1.0' blusil-demo
+```
+
+<sub>v0.1 prototype · offline mock-worker demo · not an OS sandbox</sub>
+
+[Project site](https://pullyo.github.io/blue-silence/) · [PyPI](https://pypi.org/project/blue-silence/0.1.0/) · [@BluSil22](https://x.com/BluSil22)
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/pullyo/purify">Purify</a></h3>
+<sub>AGENT SECURITY</sub>
+<p>Read-only scanner for risky AI agent instructions and configurations. Offline by default.</p>
+<a href="https://github.com/pullyo/purify">View repository ↗</a>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/pullyo/vigil">Vigil</a></h3>
+<sub>SUPPLY CHAIN</sub>
+<p>Dependency license auditing, vulnerability lookups and policy checks.</p>
+<a href="https://github.com/pullyo/vigil">View repository ↗</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/pullyo/pankeki">Pankeki</a></h3>
+<sub>CREATIVE AI</sub>
+<p>Local character creation, image editing and experimental 2D motion tools.</p>
+<a href="https://github.com/pullyo/pankeki">View repository ↗</a>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/pullyo/jangin">Jangin</a></h3>
+<sub>HUMAN-IN-THE-LOOP</sub>
+<p>An AI workflow partner with explicit approval gates.</p>
+<a href="https://github.com/pullyo/jangin">View repository ↗</a>
+</td>
+</tr>
 </table>
 
 <details>
-<summary><strong>More projects & experiments</strong></summary>
+<summary>Other public experiments</summary>
 
-- [Jangin](https://github.com/pullyo/jangin) — human-in-the-loop AI workflow with explicit approval gates.
-- [Bad Apple!! in the Terminal](https://github.com/pullyo/bad-apple-terminal) — render a local video in a terminal using black-and-white cells.
-- [Saku-27B](https://huggingface.co/plant313/Saku-27B) — Korean character-model experiment on Hugging Face.
+- [Saku-27B](https://huggingface.co/plant313/Saku-27B) — Korean character-model experiment.
+- [Bad Apple!! in the Terminal](https://github.com/pullyo/bad-apple-terminal) — local video playback using black-and-white terminal cells.
+- [Rolling Plate devlog](https://github.com/pullyo/rolling-plate-devlog) — game development journal.
 
 </details>
 
-### How I build
+## Tools & technologies
 
-```text
-keep it local when practical
-make permissions explicit
-check evidence, not just success messages
-recover the failed step, not the whole world
-```
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/Rust-161b22?style=flat-square&logo=rust&logoColor=white" alt="Rust">
-  <img src="https://img.shields.io/badge/SQLite-161b22?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite">
-  <img src="https://img.shields.io/badge/Git-161b22?style=flat-square&logo=git&logoColor=white" alt="Git">
+<p>
+<img src="https://img.shields.io/badge/Python-526BA8?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python">
+<img src="https://img.shields.io/badge/Rust-526BA8?style=flat-square&amp;logo=rust&amp;logoColor=white" alt="Rust">
+<img src="https://img.shields.io/badge/SQLite-526BA8?style=flat-square&amp;logo=sqlite&amp;logoColor=white" alt="SQLite">
+<img src="https://img.shields.io/badge/Git-526BA8?style=flat-square&amp;logo=git&amp;logoColor=white" alt="Git">
 </p>
+
+## GitHub activity
+
+<p align="center">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=pullyo&amp;bg_color=0d1428&amp;color=b8c9ed&amp;line=829fff&amp;point=e9efff&amp;area=true&amp;area_color=344f9e&amp;hide_border=true">
+<source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=pullyo&amp;bg_color=f3f7ff&amp;color=334875&amp;line=546fc2&amp;point=253d83&amp;area=true&amp;area_color=bccef8&amp;hide_border=true">
+<img alt="Contribution activity graph for pullyo" src="https://github-readme-activity-graph.vercel.app/graph?username=pullyo&amp;bg_color=0d1428&amp;color=b8c9ed&amp;line=829fff&amp;point=e9efff&amp;area=true&amp;area_color=344f9e&amp;hide_border=true" width="100%">
+</picture>
+</p>
+
+<p align="center"><sub><a href="https://github.com/pullyo?tab=overview">GitHub contribution history</a></sub></p>
 
 ---
 
-<p align="center">
-  <sub>Building in public, one verifiable step at a time.</sub>
-</p>
+<p align="center"><samp>また明日。 · see you tomorrow.</samp></p>
