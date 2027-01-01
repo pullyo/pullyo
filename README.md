@@ -1,10 +1,12 @@
 <div align="center">
 
-<img src="./assets/before-dawn.gif" width="760" alt="My profile character at a laptop beside a window before dawn" />
-
 <h1>pullyo</h1>
 
 <sub>夜明け前　·　BEFORE DAWN</sub>
+
+<br><br>
+
+<img src="./assets/before-dawn.gif" width="420" alt="My profile character at a laptop beside a window before dawn" />
 
 <p><strong>Independent developer in South Korea.</strong><br>
 Building local-first AI, safer agents, and small tools that actually help.</p>
