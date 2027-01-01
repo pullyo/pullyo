@@ -2,15 +2,29 @@
 
 ## ☕ About me
 
+<img align="right" width="112" src="https://avatars.githubusercontent.com/u/118342406?v=4&amp;s=224" alt="Iroha profile icon" />
+
 - Based in **South Korea**.
-- Independent developer building local-first AI and safer developer tools.
-- Working with **Python · Rust · SQLite**.
+- Indie developer.
+- Building local-first AI and safer tools.
+
+<p>
+<img src="https://img.shields.io/badge/Python-4B648D?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python">
+<img src="https://img.shields.io/badge/Rust-735E85?style=flat-square&amp;logo=rust&amp;logoColor=white" alt="Rust">
+<img src="https://img.shields.io/badge/SQLite-477477?style=flat-square&amp;logo=sqlite&amp;logoColor=white" alt="SQLite">
+</p>
+
+<br clear="all">
 
 ## 💻 Currently building
 
-**[Blue Silence](https://github.com/pullyo/blue-silence)** — AI coding, backed by evidence.
-
-[Project site ↗](https://pullyo.github.io/blue-silence/)
+> <sub>✦ OPEN SOURCE　·　AI AGENT TOOLS</sub>
+>
+> ### [Blue Silence](https://github.com/pullyo/blue-silence)
+>
+> AI coding, backed by evidence.
+>
+> [✧ Project site](https://pullyo.github.io/blue-silence/)　·　[Source code](https://github.com/pullyo/blue-silence)
 
 <details>
 <summary>Projects　/　プロジェクト</summary>
@@ -59,7 +73,11 @@ uvx --from 'blue-silence==0.1.0' blusil-demo
 
 ## 📫 Find me
 
-[ X ](https://x.com/PulyoSensei)　·　[ Hugging Face ](https://huggingface.co/plant313)　·　[ Website ](https://pullyo.github.io/blue-silence/)
+<p>
+<a href="https://x.com/PulyoSensei"><img src="https://img.shields.io/badge/X-333743?style=flat-square&amp;logo=x&amp;logoColor=white" alt="X"></a>
+<a href="https://huggingface.co/plant313"><img src="https://img.shields.io/badge/Hugging%20Face-735E85?style=flat-square&amp;logo=huggingface&amp;logoColor=white" alt="Hugging Face"></a>
+<a href="https://pullyo.github.io/blue-silence/"><img src="https://img.shields.io/badge/Website-477477?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Website"></a>
+</p>
 
 <div align="center">
 
