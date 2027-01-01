@@ -2,8 +2,6 @@
 
 <img src="./assets/iroha-sparkle.gif" width="100%" alt="Sakayori Iroha at a laptop, eyes sparkling" />
 
-<sub><a href="https://onnada.com/board/E000007/42643&amp;sort=1&amp;p=3">GIF source</a></sub>
-
 <h1>pullyo</h1>
 
 <samp>静かな夜、少しずつ未来を作る。</samp>
