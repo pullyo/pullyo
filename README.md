@@ -1,68 +1,91 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
-    <img alt="pullyo — solo dev in South Korea" src="./assets/header-dark.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg">
+    <img src="./assets/header-dark.svg" alt="pullyo — independent developer, South Korea" width="100%">
   </picture>
 </p>
 
 <p align="center">
-  <samp>
-    <a href="https://pullyo.github.io/blue-silence/">blue silence</a> .
-    <a href="https://github.com/pullyo/purify">purify</a> .
-    <a href="https://github.com/pullyo/vigil">vigil</a> .
-    <a href="https://x.com/PulyoSensei">x</a> .
-    <a href="https://x.com/BluSil22">@BluSil22</a> .
-    <a href="https://huggingface.co/plant313">hugging face</a>
-  </samp>
+  <samp>local-first AI · agent safety · developer tools</samp>
 </p>
 
-<br />
+<p align="center">
+  <a href="https://github.com/pullyo/blue-silence">Blue Silence</a> &nbsp;·&nbsp;
+  <a href="https://github.com/pullyo/purify">Purify</a> &nbsp;·&nbsp;
+  <a href="https://github.com/pullyo/vigil">Vigil</a> &nbsp;·&nbsp;
+  <a href="https://huggingface.co/plant313">Hugging Face</a> &nbsp;·&nbsp;
+  <a href="https://x.com/PulyoSensei">X</a>
+</p>
 
-### Now
+---
 
-| | Project | Notes |
-| --- | --- | --- |
-| **Building** | **[blue-silence](https://github.com/pullyo/blue-silence)** · [site](https://pullyo.github.io/blue-silence/) | Local control harness for AI coding agents — scoped execution, one-use approvals, independent verification, selective recovery |
-| **Security** | **[purify](https://github.com/pullyo/purify)** | Read-only security scanner for AI agent configs and dev projects |
-| **Tooling** | **[vigil](https://github.com/pullyo/vigil)** | Zero-dependency license audit, CVE scan, and SBOM generator (`npm`/`pip`/`go`/`cargo`/`composer`/`gem`) |
-| **Workflow** | **[jangin](https://github.com/pullyo/jangin)** | Human-in-the-loop AI partner with explicit approval gates before outbound actions |
-| **Creative** | **[pankeki](https://github.com/pullyo/pankeki)** | Local ComfyUI character creation and 2D motion workspace |
+### Hello, I'm pullyo.
+
+I'm an independent developer based in South Korea. I build small, inspectable tools around AI agents, local workflows, and the parts of software that are easy to overlook: **permissions, evidence, and recovery**.
+
+I like practical experiments, careful boundaries, and demos you can reproduce yourself.
+
+### Selected work
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/pullyo/blue-silence">Blue Silence</a></h3>
+      <p><strong>Control harness for AI coding agents</strong></p>
+      <p>Scoped execution, one-use approvals, independent evidence checks, and selective recovery. A v0.1 prototype, not an OS sandbox.</p>
+      <a href="https://pullyo.github.io/blue-silence/">Website</a> · <a href="https://github.com/pullyo/blue-silence">Source</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/pullyo/purify">Purify</a></h3>
+      <p><strong>Read-only security scanner</strong></p>
+      <p>Looks for risky instructions and configurations across AI agent surfaces and development projects. Python standard library, offline by default.</p>
+      <a href="https://github.com/pullyo/purify">Explore repository</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/pullyo/vigil">Vigil</a></h3>
+      <p><strong>Dependency supply-chain checks</strong></p>
+      <p>License auditing, opt-in vulnerability lookup, policy checks, and CI-friendly reports across popular package ecosystems.</p>
+      <a href="https://github.com/pullyo/vigil">Explore repository</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/pullyo/pankeki">Pankeki</a></h3>
+      <p><strong>Local character-creation workspace</strong></p>
+      <p>An experimental studio for AI-assisted image generation, editing, and 2D motion with local creative tools.</p>
+      <a href="https://github.com/pullyo/pankeki">Explore repository</a>
+    </td>
+  </tr>
+</table>
 
 <details>
-<summary><b>Experiments & releases</b></summary>
+<summary><strong>More projects & experiments</strong></summary>
 
-- **[bad-apple-terminal](https://github.com/pullyo/bad-apple-terminal)** — Terminal player for *Bad Apple!!* without scanline gaps.
-- **[rolling-plate-devlog](https://github.com/pullyo/rolling-plate-devlog)** — Dev log for *Rolling Plate: Director's Cut* (2026 Epic AI MegaJam).
-- **[Saku-27B](https://huggingface.co/plant313/Saku-27B)** — Open Korean character model release on Hugging Face.
+- [Jangin](https://github.com/pullyo/jangin) — human-in-the-loop AI workflow with explicit approval gates.
+- [Bad Apple!! in the Terminal](https://github.com/pullyo/bad-apple-terminal) — render a local video in a terminal using black-and-white cells.
+- [Saku-27B](https://huggingface.co/plant313/Saku-27B) — Korean character-model experiment on Hugging Face.
 
 </details>
 
-<br />
+### How I build
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=pullyo&amp;theme=github_dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=pullyo&amp;theme=github" />
-    <img alt="GitHub Stats" height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=pullyo&amp;theme=github_dark" />
-  </picture>
-  &nbsp;
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=pullyo&amp;theme=github_dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=pullyo&amp;theme=github" />
-    <img alt="Repos per Language" height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=pullyo&amp;theme=github_dark" />
-  </picture>
+```text
+keep it local when practical
+make permissions explicit
+check evidence, not just success messages
+recover the failed step, not the whole world
+```
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Rust-161b22?style=flat-square&logo=rust&logoColor=white" alt="Rust">
+  <img src="https://img.shields.io/badge/SQLite-161b22?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite">
+  <img src="https://img.shields.io/badge/Git-161b22?style=flat-square&logo=git&logoColor=white" alt="Git">
 </p>
 
-<br />
+---
 
 <p align="center">
-  <img alt="Python" src="https://img.shields.io/badge/Python-1f2328?style=flat-square&logo=python&logoColor=white" />
-  <img alt="Rust" src="https://img.shields.io/badge/Rust-1f2328?style=flat-square&logo=rust&logoColor=white" />
-  <img alt="SQLite" src="https://img.shields.io/badge/SQLite-1f2328?style=flat-square&logo=sqlite&logoColor=white" />
-  <img alt="Git" src="https://img.shields.io/badge/git_worktree-1f2328?style=flat-square&logo=git&logoColor=white" />
-</p>
-
-<p align="center">
-  <sub><code>agent harnesses</code> · <code>verification &amp; safety</code> · <code>local-first AI</code> · <code>zero-dep tooling</code></sub>
+  <sub>Building in public, one verifiable step at a time.</sub>
 </p>
