@@ -2,7 +2,9 @@
 
 <sub>夜明け前　·　before dawn</sub>
 
-<img src="./assets/before-dawn.gif" width="420" alt="My profile character at a laptop beside a window before dawn" />
+<img src="./assets/iroha-sparkle.gif" width="512" alt="Sakayori Iroha at a laptop, eyes sparkling" />
+
+<sub><a href="https://onnada.com/board/E000007/42643&amp;sort=1&amp;p=3">GIF source</a></sub>
 
 <h1>pullyo</h1>
 
